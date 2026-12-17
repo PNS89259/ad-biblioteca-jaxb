@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           targetNamespace="http://example.com/biblioteca"
+           xmlns="http://example.com/biblioteca"
+           elementFormDefault="qualified">
+
+    <!-- Elemento raíz: Biblioteca -->
+    <xs:element name="Biblioteca" type="Biblioteca"/>
+
+    <!-- Definición del tipo Biblioteca -->
+    <xs:complexType name="Biblioteca">
+        <xs:sequence>
+            <xs:element name="Estanteria" type="Estanteria" maxOccurs="unbounded"/>
+        </xs:sequence>
+        <xs:attribute name="nombre" type="xs:string" use="required"/>
+        <xs:attribute name="ciudad" type="xs:string" use="required"/>
+        <xs:attribute name="fechaInventario" type="xs:date" use="optional"/>
+    </xs:complexType>
+
+    <!-- Definición del tipo Estanteria -->
+    <xs:complexType name="Estanteria">
+        <xs:sequence>
+            <xs:element name="Libro" type="Libro" maxOccurs="unbounded"/>
+        </xs:sequence>
+        <xs:attribute name="id" type="xs:string" use="required"/>
+        <xs:attribute name="tema" type="xs:string" use="required"/>
+    </xs:complexType>
+
+    <!-- Definición del tipo Libro -->
+    <xs:complexType name="Libro">
+        <xs:attribute name="titulo" type="xs:string" use="required"/>
+        <xs:attribute name="autor" type="xs:string" use="required"/>
+        <xs:attribute name="anio" type="xs:int" use="required"/>
+        <xs:attribute name="paginas" type="xs:int" use="required"/>
+        <xs:attribute name="isbn" type="xs:string" use="optional"/>
+        <xs:attribute name="prestado" type="xs:boolean" default="false"/>
+    </xs:complexType>
+
+</xs:schema>
