@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Biblioteca xmlns="http://example.com/biblioteca"
+            nombre="Biblioteca de Asturias" ciudad="Oviedo" fechaInventario="2026-10-01">
+    <Estanteria id="OV-N1" tema="Novela">
+            <Libro titulo="La Regenta" autor="Leopoldo Alas Clarín" anio="1884" paginas="720" prestado="true"/>
+            <Libro titulo="Su único hijo" autor="Leopoldo Alas Clarín" anio="1891" paginas="330"/>
+            <Libro titulo="Fortunata y Jacinta" autor="Benito Pérez Galdós" anio="1887" paginas="1100"/>
+            <Libro titulo="Marianela" autor="Benito Pérez Galdós" anio="1878" paginas="220" prestado="true"/>
+    </Estanteria>
+    <Estanteria id="OV-P1" tema="Poesía">
+            <Libro titulo="Rimas" autor="Gustavo Adolfo Bécquer" anio="1871" paginas="160"/>
+            <Libro titulo="Campos de Castilla" autor="Antonio Machado" anio="1912" paginas="200"/>
+    </Estanteria>
+    <Estanteria id="OV-T1" tema="Teatro">
+            <Libro titulo="Bodas de sangre" autor="Federico García Lorca" anio="1933" paginas="120"/>
+    </Estanteria>
+</Biblioteca>

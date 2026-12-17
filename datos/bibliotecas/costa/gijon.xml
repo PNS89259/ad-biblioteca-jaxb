@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Biblioteca xmlns="http://example.com/biblioteca"
+            nombre="Biblioteca Jovellanos" ciudad="Gijón" fechaInventario="2026-10-03">
+    <Estanteria id="GI-N1" tema="Novela">
+            <Libro titulo="Don Quijote de la Mancha" autor="Miguel de Cervantes" anio="1605" paginas="1250" prestado="true"/>
+            <Libro titulo="Novelas ejemplares" autor="Miguel de Cervantes" anio="1613" paginas="540"/>
+            <Libro titulo="La aldea perdida" autor="Armando Palacio Valdés" anio="1903" paginas="310"/>
+            <Libro titulo="José" autor="Armando Palacio Valdés" anio="1885" paginas="260"/>
+    </Estanteria>
+    <Estanteria id="GI-T1" tema="Teatro">
+            <Libro titulo="La Celestina" autor="Fernando de Rojas" anio="1499" paginas="340"/>
+            <Libro titulo="Yerma" autor="Federico García Lorca" anio="1934" paginas="110" prestado="true"/>
+    </Estanteria>
+</Biblioteca>

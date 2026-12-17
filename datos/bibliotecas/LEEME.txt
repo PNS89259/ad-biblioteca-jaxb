@@ -1,0 +1,1 @@
+Inventario de las bibliotecas. Un fichero XML por biblioteca.

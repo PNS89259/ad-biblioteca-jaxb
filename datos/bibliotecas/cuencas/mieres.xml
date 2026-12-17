@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Biblioteca xmlns="http://example.com/biblioteca"
+            nombre="Biblioteca de Mieres" ciudad="Mieres" fechaInventario="2026-10-06">
+    <Estanteria id="MI-N1" tema="Novela">
+            <Libro titulo="Zalacaín el aventurero" autor="Pío Baroja" anio="1908" paginas="muchas"/>
+            <Libro titulo="San Manuel Bueno, mártir" autor="Miguel de Unamuno" anio="1931" paginas="90"/>
+    </Estanteria>
+</Biblioteca>

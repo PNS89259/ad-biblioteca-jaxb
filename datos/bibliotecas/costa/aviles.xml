@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Biblioteca xmlns="http://example.com/biblioteca"
+            nombre="Biblioteca Bances Candamo" ciudad="Avilés" fechaInventario="2026-10-05">
+    <Estanteria id="AV-N1" tema="Novela">
+            <Libro titulo="Misericordia" autor="Benito Pérez Galdós" anio="1897" paginas="380"/>
+            <Libro titulo="Niebla" autor="Miguel de Unamuno" anio="1914" paginas="290" prestado="true"/>
+            <Libro titulo="El árbol de la ciencia" autor="Pío Baroja" anio="1911" paginas="330"/>
+            <Libro titulo="Los pazos de Ulloa" autor="Emilia Pardo Bazán" anio="1886" paginas="420"/>
+    </Estanteria>
+    <Estanteria id="AV-P1" tema="Poesía">
+            <Libro titulo="Cantares gallegos" autor="Rosalía de Castro" anio="1863" paginas="230"/>
+            <Libro titulo="Romancero gitano" autor="Federico García Lorca" anio="1928" paginas="140" prestado="true"/>
+    </Estanteria>
+</Biblioteca>
